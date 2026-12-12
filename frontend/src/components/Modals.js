@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 
-const API = 'https://yonomatka.com';
+const API = 'https://sattamatka-deepak-wjnn.onrender.com';
 
 // ────────────────────────────────────────────────
 //  ADD MONEY MODAL — Dark Theme
