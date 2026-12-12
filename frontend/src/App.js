@@ -14,7 +14,7 @@ import AdminPanel, { AdminLogin } from './pages/AdminPanel';
 
 import { INIT_BIDS, INIT_TXNS } from './data/gameData';
 
-const API = 'https://yonomatka.com';
+const API = 'https://sattamatka-deepak-wjnn.onrender.com';
 
 
 function apiCall(path, method = 'GET', body = null) {
