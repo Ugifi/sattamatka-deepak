@@ -20,7 +20,7 @@ React.useEffect(() => {
 }, [apiCall]);
 
   // 🔥 Smart Image Checker Logic 🔥
-  const API_URL = 'https://yonomatka.com';
+  const API_URL = 'https://sattamatka-deepak-wjnn.onrender.com';
   const defaultAvatar = "https://api.dicebear.com/7.x/avataaars/svg?seed=Lucky&backgroundColor=ffcc00";
   
   const getAvatarUrl = () => {
