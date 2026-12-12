@@ -1,4 +1,4 @@
-const API_URL = 'https://yonomatka.com/api';
+const API_URL = 'https://sattamatka-deepak-wjnn.onrender.com';
 
 const getHeaders = () => ({
   'Content-Type': 'application/json',
