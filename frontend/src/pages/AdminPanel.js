@@ -4,7 +4,7 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 
-const API = 'https://yonomatka.com'; // Change this to your backend API URL
+const API = 'https://sattamatka-deepak-wjnn.onrender.com'; // Change this to your backend API URL
 
 
 function toIST(dateStr) {
