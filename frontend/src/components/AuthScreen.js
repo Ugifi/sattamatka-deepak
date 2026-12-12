@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 
-const API_URL = 'https://yonomatka.com';
+const API_URL = 'https://sattamatka-deepak-wjnn.onrender.com';
 
 function ForgotPasswordModal({ onClose }) {
   const [step, setStep] = useState(1);
