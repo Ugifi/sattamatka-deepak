@@ -73,7 +73,7 @@ export default function HomeScreen({ wallet, onAdd, onWith, onPlay, navigate, ap
     const fetchSettings = async () => {
       try {
         const token = localStorage.getItem('mk_token');
-        const API_URL = 'https://yonomatka.com';
+        const API_URL = 'https://sattamatka-deepak-wjnn.onrender.com';
         const res = await fetch(`${API_URL}/api/admin/settings`, {
           headers: { 'Authorization': `Bearer ${token}` }
         });
@@ -99,7 +99,7 @@ export default function HomeScreen({ wallet, onAdd, onWith, onPlay, navigate, ap
     const fetchGames = async () => {
       try {
         const token = localStorage.getItem('mk_token');
-        const API_URL = 'https://yonomatka.com';
+        const API_URL = 'https://sattamatka-deepak-wjnn.onrender.com';
         const res = await fetch(`${API_URL}/api/games`, {
           headers: { 'Authorization': `Bearer ${token}` }
         });
